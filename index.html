@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Navidad Especial</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<canvas id="snow"></canvas>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>🎄 Feliz Navidad 🎄</h1>
+    <p>La Navidad es tiempo de amor, unión y esperanza</p>
+
+    <div class="countdown">
+        <div><span id="days">0</span>Días</div>
+        <div><span id="hours">0</span>Horas</div>
+        <div><span id="minutes">0</span>Min</div>
+        <div><span id="seconds">0</span>Seg</div>
+    </div>
+</section>
+
+<!-- MENSAJE + ÁRBOL 1 -->
+<section class="message-tree">
+    <div class="message">
+        <h2 class="red-title">Un mensaje especial de Navidad</h2>
+        <p>
+            La Navidad es un momento para reflexionar, agradecer
+            y compartir con quienes más queremos. Que cada luz
+            encendida sea una esperanza y cada abrazo un recuerdo
+            inolvidable lleno de amor.
+        </p>
+    </div>
+
+    <div class="tree-side">
+        <img src="img/arbol1.jpg" alt="Árbol de Navidad Real">
+    </div>
+</section>
+
+<!-- ÁRBOL 2 -->
+<section class="real-tree">
+    <h2>Mi Árbol de Navidad</h2>
+    <img src="img/arbol2.jpg" alt="Árbol de Navidad Real">
+</section>
+
+<!-- DESEOS -->
+<section class="wish-section">
+    <h2>✨ Escribe tu deseo de Navidad ✨</h2>
+    <textarea id="wishInput" placeholder="Escribe aquí tu deseo..."></textarea>
+    <br>
+    <button onclick="saveWish()">Enviar deseo</button>
+    <p id="wishResult"></p>
+</section>
+
+<!-- REGALOS -->
+<section class="gifts">
+    <h2>🧸 Pequeños regalos, grandes emociones</h2>
+    <div class="gift-grid">
+        <img src="img/regalo1.jpg" alt="Regalo">
+        <img src="img/regalo2.jpg" alt="Regalo">
+        <img src="img/peluche.jpg" alt="Peluche">
+    </div>
+</section>
+
+<footer>
+    <p>✨ Que esta Navidad llene tu hogar de felicidad ✨</p>
+    <p>© <span id="year"></span> — Karen Yelena Anchundia Pillasagua</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
